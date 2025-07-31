@@ -1,0 +1,1 @@
+function add(){let v=document.getElementById('novaTarefa').value;if(!v)return;let li=document.createElement('li');li.textContent=v;li.onclick=function(){this.remove()};document.getElementById('lista').appendChild(li);document.getElementById('novaTarefa').value=''}
